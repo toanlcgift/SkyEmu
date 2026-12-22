@@ -2544,9 +2544,6 @@ SKYEMU_API void se_load_html(const char *filename){
 
     html_content = str;
 
-    // Use html_content as needed
-    printf("Loaded HTML content:\n%s\n", html_content);
-
     free(data);
 }
 SKYEMU_API void se_load_rom(const char *filename){
